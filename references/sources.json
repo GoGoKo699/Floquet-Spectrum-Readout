@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R1",
+    "citation": "Brassard, Høyer, Mosca and Tapp, Quantum Amplitude Amplification and Estimation, v1",
+    "url": "https://arxiv.org/abs/quant-ph/0005055v1",
+    "context": "section 2, derives the two-reflection rotation. Read Lemma 1 and the success probability following it."
+  },
+  {
+    "id": "R2",
+    "citation": "Joshi et al., Probing many-body quantum chaos with quantum simulators",
+    "url": "https://arxiv.org/abs/2106.15530",
+    "context": "abstract, describes randomized measurements of spectral form factors, including in Floquet models. Here the observable is a coherent return at one period and the objective is binary classification."
+  },
+  {
+    "id": "R3",
+    "citation": "Gu et al., Simulating quantum chaos without chaos",
+    "url": "https://arxiv.org/abs/2410.18196",
+    "context": "paragraph on testing eigenvalue statistics, considers multiple samples from Hamiltonian ensembles. The fixed Floquet draw, reversible period cost and variable coherence limit specify a different statistical experiment."
+  },
+  {
+    "id": "R4",
+    "citation": "Meckes and Meckes, Self-Similarity in the Circular Unitary Ensemble, v4",
+    "url": "https://arxiv.org/abs/1507.05876v4",
+    "context": "Proposition 3 and Lemma 5, explain determinantal statistics and the Bernoulli representation of counts. The derivation here uses a common Fourier grid to compare the two phase lists."
+  },
+  {
+    "id": "R5",
+    "citation": "Massart, The Tight Constant in the Dvoretzky-Kiefer-Wolfowitz Inequality",
+    "url": "https://doi.org/10.1214/aop/1176990746",
+    "context": "gives the empirical distribution tail used for independent phases. An absolute prefactor suffices."
+  }
+]
