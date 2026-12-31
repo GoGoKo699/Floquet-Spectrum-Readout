@@ -4,6 +4,10 @@ Two random Floquet systems have the same mean density of quasienergies and the s
 
 [Physical setting and result](science/model.md) · [Derivation](science/result.md) · [Related work](references/README.md)
 
+## [Two forward layers on a fixed drive](science/two-layer-spectrum.md)
+
+Every forward protocol needs at least (d + 1)/3 calls for success 2/3, even with unrestricted depth. One parallel layer of d Bell probes reaches limiting success 3/4. The [joint analysis](science/two-layer-spectrum.md) connects this model with [Quantum-Recurrence-Query-Depth](https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth).
+
 ## How to study the result
 
 Replace the preparation in amplitude amplification by one Floquet period on half an entangled pair. The good subspace is the initial pair itself. Derive the return angle for one fixed drive before averaging over the phase law. Then ask whether any different observable could use fewer periods.
