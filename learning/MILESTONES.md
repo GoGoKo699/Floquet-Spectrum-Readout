@@ -41,3 +41,7 @@ Use the [proof](../science/result.md) and [finite examples](../verification/READ
 28. **Why use affinity?** Convert vector distance into a quadratic deficit for one shot.
 29. **How does adaptation enter?** Induct on the remaining budget using conditional affinities.
 30. **When does increasing coherence stop helping?** Translate the total variation bound into both cost regimes.
+
+## Applying the final milestone to [two forward layers on a fixed drive](../science/two-layer-spectrum.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 7](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) (Cambridge, 2018) for unitary averaging and the symmetric subspace. Distinguish two powers of the same draw from independent samples by testing the return amplitude. Compare your calculation with the [finite check](../verification/check_two_layer_spectrum.py).
